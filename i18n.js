@@ -11,6 +11,7 @@
     'hero.lead': 'Un conjunto de aplicaciones para sonido, iluminación y visual. Herramientas abiertas para que todo tu show viva en el mismo sitio.',
     'hero.apps': 'Ver las apps',
     'hero.idea': 'La idea',
+    'discord.join': 'Sumate al Discord',
     'area.sound': 'Sonido',
     'area.lighting': 'Iluminación',
     'area.visuals': 'Visual',

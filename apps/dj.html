@@ -63,7 +63,7 @@ td .tag { display: inline-block; min-width: 18px; padding: 0 5px; font: 700 10px
 <script>
 const { h, knob, fader, slide, meter, btn } = UI;
 UI.bar(['File', 'Library', 'Decks', 'Record', 'Effects', 'View']);
-const CUES = ['#ff8080', '#ffb000', '#1fd6ae', '#5ccbff', '#b388ff'];
+const CUES = ['#ff3333', '#ffb000', '#1fd6ae', '#5ccbff', '#b388ff'];
 
 function deck(id, side, t) {
   const pads = h('div.pads', Array.from({ length: 8 }, (_, i) => i < t.cues
@@ -117,7 +117,7 @@ rows.forEach((r, i) => T.append(h('tr' + (i === 2 ? '.sel' : ''),
   h('td', r[1]), h('td.dim', r[2]), h('td.n', r[3]), h('td.mono', r[4]), h('td.n', r[5]), h('td.dim', r[6]))));
 
 const red = getComputedStyle(document.body).getPropertyValue('--dj').trim();
-UI.wave(document.getElementById('oA'), { seed: 11, color: red, played: .54, bars: 260, dimColor: '#6b3a3a' });
+UI.wave(document.getElementById('oA'), { seed: 11, color: red, played: .54, bars: 260, dimColor: '#6b1d1d' });
 UI.wave(document.getElementById('oB'), { seed: 29, color: '#f2f2f2', played: .13, bars: 260, dimColor: '#555' });
 UI.wave(document.getElementById('wA'), { seed: 5, color: red, bars: 420, played: 0 });
 UI.wave(document.getElementById('wB'), { seed: 41, color: '#f2f2f2', bars: 420, played: 0 });

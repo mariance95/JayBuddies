@@ -2,7 +2,7 @@
 :root {
   --bg: #0a0a0a; --panel: #151515; --panel2: #1e1e1e; --panel3: #262626; --line: #303030;
   --text: #f2f2f2; --dim: #8c8c8c; --ink: #0a0a0a;
-  --vj: #1fd6ae; --dj: #ff8080; --lj: #ffb000; --sj: #b388ff; --cj: #5ccbff;
+  --vj: #1fd6ae; --dj: #ff3333; --lj: #ffb000; --sj: #b388ff; --cj: #5ccbff;
   --good: #1fd6ae; --hot: #ffb000; --clip: #ff8080;
   --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 }
